@@ -49,8 +49,7 @@
           grid(
             columns: (1fr, auto),
             gutter: 1em,
-            [#short-display#entry.label#long-display#description#reference#entry.label],
-            [#entry.pages.join(", ")],
+            [#short-display#entry.label#long-display#description#reference], [#entry.pages.join(", ")],
           )
         },
       ),
