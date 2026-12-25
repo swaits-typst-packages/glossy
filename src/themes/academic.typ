@@ -51,7 +51,7 @@
           grid(
             columns: (1fr, auto),
             gutter: 0.75em,
-            [#short-display#long-display#description#reference#entry.label],
+            [#short-display#entry.label#long-display#description#reference],
             text(fill: rgb("#666666"), entry.pages.join(", ")),
           )
         },
