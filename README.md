@@ -149,6 +149,13 @@ In modern web development, languages like @html and @css are essential.
 The @tps:pl need to be submitted by Friday.
 ```
 
+The simplest way to control exactly what shows is the override: put the
+text you want in brackets, as in `@html[HTML]`. It displays exactly as
+written, capitalization and plurals included, with no modifier syntax to
+learn. See [Overriding Term Text](#overriding-term-text) below. The modes
+and modifiers that follow are for when you would rather glossy generate
+the form for you.
+
 Available *modes* (they determine which information is printed and are
 mutually exclusive):
 
