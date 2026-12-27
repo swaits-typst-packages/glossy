@@ -94,10 +94,10 @@ These modifiers are semantically mutually exclusive. When multiple are used,
   display-text: none,
 )
 #assert-panic(manual-gls.with("tps", ("short", "long")))
-#let msg-short-long = "panicked with: \"Cannot mix modes \", (\"short\", \"long\"), \", pick one.\""
-#let msg-short-both = "panicked with: \"Cannot mix modes \", (\"short\", \"both\"), \", pick one.\""
-#let msg-long-both = "panicked with: \"Cannot mix modes \", (\"long\", \"both\"), \", pick one.\""
-#let msg-short-long-both = "panicked with: \"Cannot mix modes \", (\"short\", \"long\", \"both\"), \", pick one.\""
+#let msg-short-long = "panicked with: Cannot mix modes , (\"short\", \"long\"), , pick one."
+#let msg-short-both = "panicked with: Cannot mix modes , (\"short\", \"both\"), , pick one."
+#let msg-long-both = "panicked with: Cannot mix modes , (\"long\", \"both\"), , pick one."
+#let msg-short-long-both = "panicked with: Cannot mix modes , (\"short\", \"long\", \"both\"), , pick one."
 
 #table(
   columns: 2,
