@@ -150,9 +150,13 @@
 // 2. Mode-Based Prefix
 // Idea: Add a prefix indicating the mode, and then show the term(s).
 #let format-mode-prefix(mode, short-form, long-form) = {
-  let prefix = if mode == "short" { "S:" } else if mode == "long" {
+  let prefix = if mode == "short" {
+    "S:"
+  } else if mode == "long" {
     "L:"
-  } else { "B:" }
+  } else {
+    "B:"
+  }
   if mode == "short" {
     prefix + short-form
   } else if mode == "long" {
@@ -202,7 +206,9 @@
   let s_len = str(short-form.len())
   let l_len = if long-form != none and long-form != "" {
     str(long-form.len())
-  } else { "0" }
+  } else {
+    "0"
+  }
 
   if mode == "short" {
     short-form + " [len:" + s_len + "]"
